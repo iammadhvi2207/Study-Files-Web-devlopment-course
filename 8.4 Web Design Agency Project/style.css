@@ -1,0 +1,91 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 50px 50px 0 50px;
+  background-color: #faf9f6;
+  display: flex;
+  flex-direction: column;
+  min-height: 95vh;
+}
+.main{
+  flex:1;
+}
+
+h1 {
+  font-size: 5rem;
+  display: block;
+  width: 95%;
+}
+
+.creative{
+  color: midnightblue;
+}
+
+footer {
+  color: midnightblue;
+  text-align: right;
+  clear: both;
+}
+
+.tile-image{
+  height:200px;
+  float: left;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+.left{
+  float: left;
+}
+
+.right{
+  float: right;
+}
+
+.card{
+  width: 45%;
+  display: inline-block;
+}
+
+@media (max-width: 745px) {
+
+  h1{
+    text-align: center;
+    font-size: 3.5rem;
+  }
+
+}
+
+@media (max-width: 680px) {
+
+  .card{
+    width: 100%;
+    display: block;
+    margin-bottom: 20px;
+  }
+
+  .tile-image{
+    height: 250px;
+    width: 100%;
+  }
+
+  .logo{
+    width: 200px;
+  }
+
+}
+
+@media (max-width: 1300px)
+{
+  
+  .tile-image{
+    width: 100%;
+    height: 250px;
+    margin-bottom: 10px;
+  }
+
+  .card-title{
+    display: block;
+    clear: left;
+  }
+
+}

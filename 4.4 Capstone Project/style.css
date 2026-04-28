@@ -1,0 +1,49 @@
+*{
+    background-color: #3C5B6F;
+    font-family: "Exo 2", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+ul{
+    list-style-position: inside;
+}
+
+ol{
+    list-style-position: inside;
+}
+
+h1{
+    font-size: 40pt;
+    font-weight: 800;
+    color: #DFD0B8;
+}
+
+h2{
+    font-size: 20pt;
+    font-weight: 700;
+    color: #948979;
+}
+
+p{
+    font-size: 10pt;
+    font-weight: 600;
+    color: #DFD0B8;
+}
+
+a{
+    color: #948979;
+}
+
+.edu{
+    color: #DFD0B8;
+}
+
+.work{
+    color: #DFD0B8;    
+}
+
+.skills{
+    color: #DFD0B8;
+}
